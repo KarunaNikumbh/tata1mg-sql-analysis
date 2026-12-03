@@ -50,4 +50,4 @@ Tata 1mg's leadership wants a data-backed review of the last two years: where re
 ## Credits
 The dataset and the starting questions come from the WsCube Tech session by Ayushi Jain. Questions 1, 4, 5, 7, 8, 9, 11 and 12 are adapted from the session, and 6, 10, 16, 19 and 20 from its homework. I extended several of them (for example, adding revenue lost in Q8). Questions 2, 3, 13, 14, 15, 17, 18, 21 and 22, the SQL Server conversion, the insights and the recommendations are my own work.
 
-**Author:** Karuna Nikumbh · PGDM Business Analytics, RIIM Pune
+**Author:** Karuna Nikumbh · PGDM Business Analytics, RIIM Pune · [LinkedIn](www.linkedin.com/in/karuna-nikumbh)
